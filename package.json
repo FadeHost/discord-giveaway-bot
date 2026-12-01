@@ -1,17 +1,9 @@
 {
-  "name": "fadehost-giveaway-bot",
-  "version": "1.0.0",
-  "description": "Giveaways with a button to enter, timed endings, winner picks and rerolls. Hosted by FadeHost.",
-  "type": "module",
-  "main": "index.js",
-  "scripts": {
-    "start": "node index.js"
-  },
-  "engines": {
-    "node": ">=20"
-  },
-  "dependencies": {
-    "discord.js": "^14.16.3"
-  },
-  "license": "MIT"
+  "name": "bot-discord-completo",
+  "version": "5.0.0",
+  "description": "Bot de Discord: bienvenidas, anuncios, tickets, panel admin y panel de pruebas",
+  "main": "src/index.js",
+  "scripts": { "start": "node src/index.js" },
+  "engines": { "node": ">=20.12.0" },
+  "dependencies": { "discord.js": "^14.26.0" }
 }
